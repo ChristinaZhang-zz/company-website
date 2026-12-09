@@ -67,14 +67,28 @@ nav {
 }
 
 .logo {
-    display: flex; align-items: center; gap: 0.75rem;
-    font-size: 1.5rem; font-weight: 800; color: var(--primary-brand);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 1.5rem;
+    font-weight: 700;
 }
-.logo-img { height: 40px; width: 40px; border-radius: 50%; object-fit: cover; }
+
+.logo-img {
+    height: 80px;          /* Makes the logo significantly larger and easier to read */
+    width: auto;           /* Keeps original proportions without stretching */
+    border-radius: 10px;   /* Frames the off-white background like a clean badge */
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    object-fit: contain;
+}
 
 nav ul { display: flex; list-style: none; gap: var(--spacing-md); align-items: center;}
 nav ul li a { color: var(--text-primary); font-weight: 600; }
 nav ul li a:hover { color: var(--primary-brand); }
+
+
+
 
 .btn-dark-mode {
     background: none; border: none; font-size: 1.5rem; cursor: pointer;
@@ -211,7 +225,7 @@ footer {
 /* Style for all company images */
 .company-image {
     width: 100%;             /* Makes the image scale with the screen width */
-    max-width: 500px;        /* Prevents images from getting too massive on desktop */
+    max-width: 700px;        /* Prevents images from getting too massive on desktop */
     height: auto;            /* Maintains original proportions so images don't stretch */
     border-radius: 10px;     /* Rounds the corners nicely for a modern look */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle soft shadow */

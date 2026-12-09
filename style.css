@@ -225,7 +225,7 @@ footer {
 /* Style for all company images */
 .company-image {
     width: 100%;             /* Makes the image scale with the screen width */
-    max-width: 700px;        /* Prevents images from getting too massive on desktop */
+    max-width: 600px;        /* Prevents images from getting too massive on desktop */
     height: auto;            /* Maintains original proportions so images don't stretch */
     border-radius: 10px;     /* Rounds the corners nicely for a modern look */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle soft shadow */
